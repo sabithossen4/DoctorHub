@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "question": "What is useState and how does it work in React?",
+    "answer": "UseState is a React Hook that allows functional components to have state variables. It returns an array with two elements: the current state value and a function to update it. When the state update function is called, React re-renders the component to reflect the new state.",
+    "addtime": "2024-04-12"
+  },
+  {
+    "id": 2,
+    "question": "What is the purpose of useEffect in React?",
+    "answer": "UseEffect is a React Hook used for handling side effects in functional components. Examples include data fetching, setting up subscriptions, or manually changing the DOM. It runs after the render and can depend on certain variables, so it re-runs when those variables change.",
+    "addtime": "2023-05-15"
+  },
+  {
+    "id": 3,
+    "question": "What is a custom hook in React and when should you use one?",
+    "answer": "A custom hook is a JavaScript function whose name starts with 'use' and that can call other hooks. You should use a custom hook when you want to extract and reuse logic between multiple components. This promotes cleaner and more maintainable code.",
+    "addtime": "2022-06-20"
+  },
+  {
+    "id": 4,
+    "question": "Difference between controlled and uncontrolled components? Which one is better?",
+    "answer": "Controlled components are those where form data is handled by the React component using state. Uncontrolled components keep the data in the DOM and are accessed using refs. Controlled components offer better control and validation, so they are generally preferred in most React applications.",
+    "addtime": "2023-07-25"
+  },
+  {
+    "id": 5,
+    "question": "Tell us something about useFormStatus() (explore and explain) ?",
+    "answer": "UseFormStatus() is a React Hook used with server actions (especially in frameworks like Next.js App Router). It gives information about the current status of a form submission, such as whether it is 'pending'. This is useful for showing loading indicators or disabling buttons while the form is submitting.",
+    "addtime": "2024-08-10"
+  }
+]
